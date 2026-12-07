@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/assets/hero.png" alt="XYMIKU Hairclip Board: Number board for the limited-edition XYMIKU.39 hairclip: shows which of the 39 numbers are taken; claims need a passcode" width="100%"></p>
+
 # xy-hairclip
 
 Number board for the limited edition XYMIKU.39 hairclip (39 pieces). Anyone can open
@@ -72,6 +74,18 @@ branch `main`.
 
 Branches: `feature/*` → `dev` → PR → `main`.
 
+## Stack
+
+- Cloudflare Worker (`src/index.js`) serving `public/index.html` and a small claim API, with a rate-limit binding
+- Google Apps Script (`apps-script/Code.gs`) writing claims to the Google Sheet
+- Tests: `node --test`
+
+<!-- tbj:license:start · managed by tbj-brand — edits inside are overwritten -->
 ## License
 
-Dual licensed: [AGPLv3](LICENSE), or a [commercial license](COMMERCIAL-LICENSE.md).
+This project is dual licensed.
+
+- **Community Edition** — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- **Commercial License** — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
+<!-- tbj:license:end -->
+
