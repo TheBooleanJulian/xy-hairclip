@@ -8,6 +8,12 @@ crossed out, with the owner's name). Only xymiku.39 can put a name on a number: 
 claim form needs a passcode. Names are written straight into the
 [hairclip Google Sheet](https://docs.google.com/spreadsheets/d/1rt2I3dokmsPwD_i4MYnfD0r5ehBLeu7kG-bHOJQqFas/edit).
 
+## Screenshots
+
+Shown with demo names.
+
+![Numbered grid of 39 hairclips with number 11 selected and the claim form below](docs/screenshots/numbers.png)
+
 ## How it works
 
 ```text
